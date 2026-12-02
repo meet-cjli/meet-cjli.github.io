@@ -1,0 +1,15 @@
+---
+---
+<article class="paper">
+  {% if entry.cover %}
+    <a class="figure" href="{{ entry.html }}" aria-label="Read {{ entry.title | escape }}">
+      <img src="{{ entry.cover | prepend: '/assets/img/faculty/' | relative_url }}" width="275" height="155" loading="lazy" alt="">
+    </a>
+  {% endif %}
+  <div class="citation">
+    <h3><a href="{{ entry.html }}">{{ entry.title }}</a></h3>
+    <p class="venue">{{ entry.venue_short }}, {{ entry.year }}</p>
+    <p class="authors">{% for author in entry.author_array %}{% if author.last == site.last_name and author.first == site.first_name %}<strong>{{ author.first }} {{ author.last }}</strong>{% else %}{{ author.first }} {{ author.last }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    <p class="resources"><a href="{{ entry.html }}">[Paper]</a>{% if entry.code %} <a href="{{ entry.code }}">[Code]</a>{% endif %}</p>
+  </div>
+</article>

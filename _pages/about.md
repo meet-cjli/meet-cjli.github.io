@@ -1,26 +1,15 @@
 ---
 layout: about
-title: about
+title: Profile
 permalink: /
-subtitle: 
-
-profile:
-  align: right
-  image: sharkfin.jpg
-  image_circular: false # crops the image to make it circular
-  address: >
-    <p>Stony Brook, NY, 11790</p>
-
-news: true  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+appointment: ZJU100 Young Professor, Ph.D. Advisor
+position: Assistant Professor
+college: College of Artificial Intelligence
+college_url: https://ai.zju.edu.cn/
+university: Zhejiang University
+university_url: https://www.zju.edu.cn/
 ---
 
+I am an Assistant Professor in the [College of Artificial Intelligence](https://ai.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/). My research interests include **adversarial machine learning**, **large language models**, and **deepfake detection**. I study how learning systems respond to manipulated data and how to tell whether a language model has reasoned through a problem or recalled an answer.
 
-I am currently a final year Ph.D. student at Stony Brook University, supervised by [Dr. Ting Wang](https://alps-lab.github.io/).  Prior to transferring to Stony Brook in 2023, I was a Ph.D. candidate at Penn State. I earned my Bachelor's degree from Tianjin University and my Master's degree from Zhejiang University (supervised by [Dr. Shouling Ji](https://nesa.zju.edu.cn/webpage/crew/jsl.html)). My research interests encompass adversarial machine learning, large language models, and deepfake detection.
-
-
-**:rotating_light: <span style="color:red">I am on the job market. Feel free to reach out if you are interested in my research or have relevant opportunities.</span> :rotating_light:**
-
-
+I began my doctoral studies at Penn State and transferred to Stony Brook University in 2023, where I worked with [Ting Wang](https://alps-lab.github.io/). I received my master’s degree from Zhejiang University, advised by [Shouling Ji](https://nesa.zju.edu.cn/webpage/crew/jsl.html), and my bachelor’s degree from Tianjin University.

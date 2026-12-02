@@ -1,79 +1,49 @@
----
-layout: default
----
-
-<!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <h1 class="post-title">
-            {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-          </h1>
-          <p class="desc">{{ page.subtitle }}</p>
-        </header>
-
-        <article>
-          {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}">
-            {%- if page.profile.image %}
-              {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
-
-              {% if page.profile.image_circular %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
-              {% else %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
-              {% endif %}
-
-              {% include figure.html
-              path=profile_image_path
-              class=profile_image_class
-              alt=page.profile.image
-              cache_bust=true -%}
-            {% endif -%}
-            {%- if page.profile.address %}
-            <div class="address">
-              {{ page.profile.address }}
-            </div>
-            {%- endif %}
-          </div>
-          {%- endif %}
-
-          <div class="clearfix">
-            {{ content }}
-          </div>
-
-          <!-- News -->
-          {% if page.news and site.announcements.enabled -%}
-            <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">news</a></h2>
-            {%- include news.html limit=true %}
-          {%- endif %}
-
-          <!-- Latest posts -->
-          {% if page.latest_posts -%}
-            <h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit;">latest posts</a></h2>
-            {%- include latest_posts.html %}
-          {%- endif %}
-
-          <!-- Selected papers -->
-          {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
-            {%- include selected_papers.html %}
-          {%- endif %}
-
-          <!-- Social -->
-          {%- if page.social %}
-            <div class="social">
-              <div class="contact-icons">
-                {% include social.html %}
-              </div>
-
-              <div class="contact-note">
-                {{ site.contact_note }}
-              </div>
-
-            </div>
-          {%- endif %}
-        <script data-goatcounter="https://changjiang.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-        </article>
-
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · {{ page.university }}</title>
+  <meta name="description" content="{{ site.title }}, {{ page.appointment }} at the {{ page.college }}, {{ page.university }}. Research interests and selected publications.">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/faculty.css' | relative_url }}">
+</head>
+<body id="home">
+  <a class="skip" href="#about">Skip to biography</a>
+  <header class="masthead">
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#home">{{ site.title }}</a>
+      <a href="#research">Research</a>
+      <a href="#home">Home</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="profile" aria-labelledby="name">
+      <div class="portrait">
+        <img src="{{ '/assets/img/sharkfin.jpg' | relative_url }}" alt="The sea framed by a coastal rock arch" width="1080" height="1440">
+      </div>
+      <div class="identity">
+        <h1 id="name">{{ site.title }} <span lang="zh-CN">李长江</span></h1>
+        <p class="role"><strong>{{ page.appointment }}</strong><br>{{ page.position }}</p>
+        <p class="affiliation"><a href="{{ page.college_url }}">{{ page.college }}</a><br><a href="{{ page.university_url }}">{{ page.university }}</a></p>
+        <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <p class="profiles"><a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN">Google Scholar</a><span aria-hidden="true"> / </span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a></p>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About Me</h2>
+      {{ content }}
+    </section>
+    <section id="research">
+      <h2>Selected Publications</h2>
+      <p class="archive">Browse the <a href="{{ '/publications/' | relative_url }}">publication archive</a> or visit <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN">Google Scholar</a> for the full list.</p>
+      {% bibliography -f papers -g none -T faculty-paper -q @*[selected=true]* %}
+    </section>
+  </main>
+  <footer class="container">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <a href="{{ '/news/' | relative_url }}">News archive</a>
+  </footer>
+  <script data-goatcounter="https://changjiang.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
