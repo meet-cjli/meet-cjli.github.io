@@ -38,9 +38,7 @@ h1 span { display: inline-block; color: #657682; font: 400 .5em/1.4 "PingFang SC
 section { scroll-margin-top: 67px; }
 h2 { font-size: clamp(27px, 2.4vw, 33px); line-height: 1.2; font-weight: 400; letter-spacing: -.026em; }
 #about p { margin-top: 12px; }
-#about > p { line-height: 1.85; }
-#about details { margin-top: 14px; }
-#about summary { width: fit-content; color: var(--link); cursor: pointer; }
+#about h3 { margin-top: 24px; font-size: 1.2rem; color: #243641; }
 #about a, .archive a { text-decoration: underline; text-decoration-color: #a6c1cc; }
 #research { margin-top: 37px; }
 .archive { margin-top: 8px; }
