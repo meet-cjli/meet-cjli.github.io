@@ -16,7 +16,7 @@ I earned my **Ph.D. in computer science** from [Stony Brook University](https://
 
 Before joining Zhejiang University, I was a **senior researcher** at [Palo Alto Networks](https://www.paloaltonetworks.com/).
 
-**Openings:** We are looking for motivated students (including PhDs, masters, and interns) and visiting scholars working in healthcare data mining, machine learning, natural language processing, and security. If you want to join my group, please send your CV to Dr. Changjiang Li ([{{ site.email }}](mailto:{{ site.email }})).
+**Openings:** My group is recruiting Ph.D. and master’s students, research interns, and visiting scholars. If you’d like to work on **trustworthy AI governance**, **security for embodied AI**, or **AI for Science**, please email your CV to [{{ site.email }}](mailto:{{ site.email }}).
 {: #openings }
 
 ### Research Interests
