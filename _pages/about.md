@@ -16,6 +16,9 @@ I earned my **Ph.D. in computer science** from [Stony Brook University](https://
 
 Before joining Zhejiang University, I was a **senior researcher** at [Palo Alto Networks](https://www.paloaltonetworks.com/).
 
+**Openings:** We are looking for motivated students (including PhDs, masters, and interns) and visiting scholars working in healthcare data mining, machine learning, natural language processing, and security. If you want to join my group, please send your CV to Dr. Changjiang Li ([{{ site.email }}](mailto:{{ site.email }})).
+{: #openings }
+
 ### Research Interests
 
 My work on **trustworthy AI governance** asks how security and privacy evaluations can guide decisions about when to deploy AI systems and how to oversee them. In **security for embodied AI**, I’m interested in how robots can act safely when their sensors or instructions are manipulated. My interest in **AI for Science** lies in using models to help scientists propose competing hypotheses and design experiments to tell them apart.
