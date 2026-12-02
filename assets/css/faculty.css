@@ -23,7 +23,7 @@ body { margin: 0; color: var(--ink); background: white; font: 16px/1.5 Lato, "He
 h1, h2, h3, p, ol { margin: 0; }
 a { color: var(--link); text-decoration: none; text-underline-offset: .18em; }
 a:hover { text-decoration: underline; }
-a:focus-visible { outline: 2px solid #2381ae; outline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #2381ae; outline-offset: 4px; }
 .container { width: min(calc(100% - 40px), var(--page-width)); margin-inline: auto; }
 .skip { position: fixed; top: -6rem; left: 1rem; z-index: 5; padding: .6rem; background: white; }
 .skip:focus { top: .25rem; }
@@ -58,7 +58,8 @@ h2 { font-size: 32px; font-weight: 400; line-height: 1.25; letter-spacing: -.02e
 #news th, #news td { padding: 8px 0; vertical-align: baseline; text-align: left; }
 #news tr + tr { border-top: 1px solid var(--line); }
 #news th { width: 7.6em; padding-right: 14px; color: #526773; font-size: 14px; font-weight: 400; white-space: nowrap; }
-.news-archive { font-size: 14px; }
+.news-archive summary { width: fit-content; padding-block: 4px; color: var(--link); font-size: 14px; cursor: pointer; }
+.news-archive summary:hover { text-decoration: underline; }
 #news td a { text-decoration: underline; text-decoration-color: #afc7d2; }
 .archive { margin-top: 8px; }
 ol.bibliography { padding: 0; list-style: none; }

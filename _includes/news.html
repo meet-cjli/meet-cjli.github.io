@@ -9,7 +9,8 @@
               {% else %}
               {% assign news_limit = news_size %}
               {% endif %}
-              {% for item in news limit: news_limit %}
+              {% assign news_offset = include.offset | default: 0 %}
+              {% for item in news offset: news_offset limit: news_limit %}
                 <tr>
                   <th scope="row">{% if item.month_only %}{{ item.date | date: "%b %Y" }}{% else %}{{ item.date | date: "%b %-d, %Y" }}{% endif %}</th>
                   <td>
