@@ -16,7 +16,7 @@ I earned my **Ph.D. in computer science** from [Stony Brook University](https://
 
 Before joining Zhejiang University, I was a **senior researcher** at [Palo Alto Networks](https://www.paloaltonetworks.com/).
 
-**Openings:** My group is recruiting Ph.D. and master’s students, research interns, and visiting scholars. If you’d like to work on **trustworthy AI governance**, **security for embodied AI**, or **AI for Science**, please email your CV to [{{ site.email }}](mailto:{{ site.email }}).
+**Openings:** If you’re a highly motivated Ph.D. student, master’s student, undergraduate, or research intern interested in my research on **trustworthy AI governance**, **security for embodied AI**, or **AI for Science**, please email me at [{{ site.email }}](mailto:{{ site.email }}).
 {: #openings }
 
 ### Research Interests
