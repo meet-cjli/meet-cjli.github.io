@@ -6,7 +6,7 @@ title: Changjiang Li # the website title (if blank, full name will be used inste
 first_name: Changjiang
 middle_name: 
 last_name: Li
-email: meet.cjli@gmail.com
+email: changjiang.li@zju.edu.cn
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Changjiang Li, Assistant Professor at the College of Artificial Intelligence, Zhejiang University.
 # footer_text: >
@@ -179,8 +179,8 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  scrollable: false # adds a vertical scroll bar if there are more than 3 news items
+  limit: 3 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: true
@@ -296,7 +296,7 @@ scholar:
   details_link: Details
 
   query: "@*"
-  sort_by: year
+  sort_by: year, month
   order: descending
   group_by: year
   group_order: descending
@@ -306,7 +306,7 @@ badges: # Display different badges for your publications
   dimensions_badge: true # Dimensions badge (https://badge.dimensions.ai/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
-filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric, venue_short, cover]
+filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric, venue_short, cover, homepage]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 3  # leave blank to always show all authors
