@@ -18,6 +18,6 @@ Before joining Zhejiang University, I was a **senior researcher** at [Palo Alto 
 
 ### Research Interests
 
-I study AI security and privacy, with a particular interest in **trustworthy AI governance**, **security for embodied AI**, and **AI for Science**. My recent work asks why [backdoors can persist in contrastive learning](https://www.usenix.org/conference/usenixsecurity24/presentation/li-changjiang) and how we can tell whether a language model [reasons through a problem or recalls an answer](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a7687987dcbbfe70ff5fb658346585df-Abstract-Conference.html).
+My work on **trustworthy AI governance** asks how security and privacy evaluations can guide decisions about when to deploy AI systems and how to oversee them. In **security for embodied AI**, I’m interested in how robots can act safely when their sensors or instructions are manipulated. My interest in **AI for Science** lies in using models to help scientists propose competing hypotheses and design experiments to tell them apart.
 
 I’ve co-authored [more than 30 papers](https://scholar.google.com/citations?user=qBBlW0gAAAAJ&hl=en) in venues including USENIX Security, ACM CCS, NDSS, NeurIPS, ICLR, ICCV, IEEE TDSC, and IEEE TIFS. My work has received multiple best paper awards, and I’ve served on the program committees of USENIX Security, ACM CCS, ICLR, and ICML.

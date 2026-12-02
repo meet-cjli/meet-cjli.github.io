@@ -1,15 +1,23 @@
 ---
 ---
-<article class="paper">
-  {% if entry.cover %}
-    <a class="figure" href="{{ entry.html }}" aria-label="Read {{ entry.title | escape }}">
+{% assign paper_url = entry.html | default: entry.url %}
+{% assign pdf_url = entry.pdf %}
+{% if pdf_url %}
+  {% unless pdf_url contains '://' %}{% assign pdf_url = pdf_url | prepend: '/assets/pdf/' | relative_url %}{% endunless %}
+{% endif %}
+{% assign paper_url = paper_url | default: pdf_url %}
+<article id="{{ entry.key | escape }}" class="paper">
+  {% if page.url == '/' and entry.cover %}
+    <a class="figure" href="{{ paper_url | escape }}" aria-label="Read {{ entry.title | escape }}">
       <img src="{{ entry.cover | prepend: '/assets/img/faculty/' | relative_url }}" width="275" height="155" loading="lazy" alt="">
     </a>
   {% endif %}
   <div class="citation">
-    <h3><a href="{{ entry.html }}">{{ entry.title }}</a></h3>
-    <p class="venue">{{ entry.venue_short }}, {{ entry.year }}</p>
+    <h3>{% if paper_url %}<a href="{{ paper_url | escape }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</h3>
+    <p class="venue">{{ entry.venue_short | default: entry.booktitle | default: entry.journal }}, {{ entry.year }}</p>
     <p class="authors">{% for author in entry.author_array %}{% if author.last == site.last_name and author.first == site.first_name %}<strong>{{ author.first }} {{ author.last }}</strong>{% else %}{{ author.first }} {{ author.last }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-    <p class="resources"><a href="{{ entry.html }}">[Paper]</a>{% if entry.code %} <a href="{{ entry.code }}">[Code]</a>{% endif %}</p>
+    {% if paper_url or entry.code %}
+      <p class="resources">{% if paper_url %}<a href="{{ paper_url | escape }}">[Paper]</a>{% endif %}{% if pdf_url and pdf_url != paper_url %} <a href="{{ pdf_url | escape }}">[PDF]</a>{% endif %}{% if entry.code %} <a href="{{ entry.code }}">[Code]</a>{% endif %}</p>
+    {% endif %}
   </div>
 </article>

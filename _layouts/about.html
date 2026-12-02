@@ -1,64 +1,38 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }} · {{ page.university }}</title>
-  <meta name="description" content="{{ site.title }}, {{ page.appointment }} at the {{ page.college }}, {{ page.university }}. Research interests, news, and recent publications.">
-  <link rel="canonical" href="{{ '/' | absolute_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/faculty.css' | relative_url }}">
-</head>
-<body id="home">
-  <a class="skip" href="#about">Skip to biography</a>
-  <header class="masthead">
-    <nav class="container" aria-label="Main navigation">
-      <a class="brand" href="#home">{{ site.title }}</a>
-      <a href="#news">News</a>
-      <a href="#research">Research</a>
-      <a href="#home">Home</a>
-    </nav>
-  </header>
-  <main class="container">
-    <section class="profile" aria-labelledby="name">
-      <div class="portrait">
-        <img src="{{ '/assets/img/sharkfin.jpg' | relative_url }}" alt="The sea framed by a coastal rock arch" width="1080" height="1440">
-      </div>
-      <div class="identity">
-        <h1 id="name">{{ site.title }} <span lang="zh-CN">李长江</span></h1>
-        <p class="role"><strong>{{ page.appointment }}</strong></p>
-        <p class="affiliation">{{ page.position }}, <a href="{{ page.college_url }}">{{ page.college }}</a><br><a href="{{ page.university_url }}">{{ page.university }}</a></p>
-        <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
-        <p class="profiles">
-          <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN"><img src="{{ '/assets/img/faculty/google-scholar.svg' | relative_url }}" width="17" height="17" alt="">Google Scholar</a>
-          <span aria-hidden="true">/</span>
-          <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"><img src="{{ '/assets/img/faculty/linkedin.svg' | relative_url }}" width="16" height="16" alt="">LinkedIn</a>
-        </p>
-      </div>
-    </section>
-    <section id="about" aria-labelledby="bio-title">
-      <h2 id="bio-title">About Me</h2>
-      {{ content }}
-    </section>
-    <section id="news" aria-labelledby="news-title">
-      <h2 id="news-title">News</h2>
-      {% include news.html limit=true %}
-      {% if site.announcements.limit and site.news.size > site.announcements.limit %}
-        <details class="news-archive">
-          <summary>Earlier news</summary>
-          {% include news.html offset=site.announcements.limit %}
-        </details>
-      {% endif %}
-    </section>
-    <section id="research" aria-labelledby="papers-title">
-      <h2 id="papers-title">Recent Publications</h2>
-      <p class="archive">Browse the <a href="{{ '/publications/' | relative_url }}">publication archive</a> or visit <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN">Google Scholar</a> for the full list.</p>
-      {% bibliography -f papers -g none -m 10 -T faculty-paper -q @*[homepage=true]* %}
-    </section>
-  </main>
-  <footer class="container">
-    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
-    <a href="#home">Back to top ↑</a>
-  </footer>
-  <script data-goatcounter="https://changjiang.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-</body>
-</html>
+---
+layout: faculty
+---
+<section class="profile" aria-labelledby="name">
+  <div class="portrait">
+    <img src="{{ '/assets/img/sharkfin.jpg' | relative_url }}" alt="The sea framed by a coastal rock arch" width="1080" height="1440">
+  </div>
+  <div class="identity">
+    <h1 id="name">{{ site.title }} <span lang="zh-CN">李长江</span></h1>
+    <p class="role"><strong>{{ page.appointment }}</strong></p>
+    <p class="affiliation">{{ page.position }}, <a href="{{ page.college_url }}">{{ page.college }}</a><br><a href="{{ page.university_url }}">{{ page.university }}</a></p>
+    <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <p class="profiles">
+      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN"><img src="{{ '/assets/img/faculty/google-scholar.svg' | relative_url }}" width="17" height="17" alt="">Google Scholar</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"><img src="{{ '/assets/img/faculty/linkedin.svg' | relative_url }}" width="16" height="16" alt="">LinkedIn</a>
+    </p>
+  </div>
+</section>
+<section id="about" aria-labelledby="bio-title">
+  <h2 id="bio-title">About Me</h2>
+  {{ content }}
+</section>
+<section id="news" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  {% include news.html limit=true %}
+  {% if site.announcements.limit and site.news.size > site.announcements.limit %}
+    <details class="news-archive">
+      <summary>Earlier news</summary>
+      {% include news.html offset=site.announcements.limit %}
+    </details>
+  {% endif %}
+</section>
+<section id="research" aria-labelledby="papers-title">
+  <h2 id="papers-title">Recent Publications</h2>
+  <p class="archive">Browse the <a href="{{ '/publications/' | relative_url }}">publication archive</a> or visit <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=zh-CN">Google Scholar</a> for the full list.</p>
+  {% bibliography -f papers -g none -m 10 -T faculty-paper -q @*[homepage=true]* %}
+</section>
