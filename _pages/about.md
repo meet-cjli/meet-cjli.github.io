@@ -3,7 +3,6 @@ layout: about
 title: Profile
 permalink: /
 appointment: ZJU100 Young Professor, Ph.D. Advisor
-position: Assistant Professor
 college: College of Artificial Intelligence
 college_url: https://ai.zju.edu.cn/
 university: Zhejiang University
