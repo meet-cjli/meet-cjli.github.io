@@ -10,7 +10,7 @@ university: Zhejiang University
 university_url: https://www.zju.edu.cn/
 ---
 
-I’m a **ZJU100 assistant professor** in the [College of Artificial Intelligence](https://ai.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/).
+I’m a **ZJU100 Young Professor** in the [College of Artificial Intelligence](https://ai.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/).
 
 I earned my **Ph.D. in computer science** from [Stony Brook University](https://www.stonybrook.edu/) under the supervision of [Dr. Ting Wang](https://alps-lab.github.io/). I received my master’s degree from Zhejiang University, where I worked with [Dr. Shouling Ji](https://nesa.zju.edu.cn/webpage/crew/jsl.html), and my bachelor’s degree from [Tianjin University](https://www.tju.edu.cn/english/).
 
